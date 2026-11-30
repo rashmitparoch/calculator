@@ -114,12 +114,6 @@ calculator/
         └── test-calculator.R
 ```
 
----
-
-## Author
-
-- **Indar Chandrakar** (<indar.chandrakards2725@gmail.com>)
-- GitHub: [@indarchandrakards2725-prog](https://github.com/indarchandrakards2725-prog)
 
 ## License
 
